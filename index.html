@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PulseWire Profile Template</title>
+    <meta
+      name="description"
+      content="A modern social profile hub template with responsive stacked buttons, rich hover states, and built-in social sharing support."
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="PulseWire Profile Template" />
+    <meta
+      property="og:description"
+      content="Share your website and social channels from one clean, mobile-friendly profile landing page."
+    />
+    <meta
+      property="og:image"
+      content="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
+    />
+    <meta property="og:url" content="https://yourusername.github.io/your-repo/" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="PulseWire Profile Template" />
+    <meta
+      name="twitter:description"
+      content="A clean profile landing page template for website and social channels, optimized for GitHub Pages."
+    />
+    <meta
+      name="twitter:image"
+      content="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
+    />
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="profile-card" aria-labelledby="profile-title">
+        <header class="profile-header">
+          <img id="profile-logo" class="brand-logo" src="" alt="Brand logo" loading="lazy" />
+          <h1 id="profile-title">Loading title...</h1>
+          <p id="profile-location" class="location"></p>
+          <p id="profile-tagline" class="tagline"></p>
+        </header>
+
+        <section class="utility-actions" aria-label="Share this profile">
+          <button id="share-facebook" class="util-btn" type="button">Facebook</button>
+          <button id="share-telegram" class="util-btn" type="button">Telegram</button>
+          <button id="share-twitter" class="util-btn" type="button">Twitter/X</button>
+          <button id="share-linkedin" class="util-btn" type="button">LinkedIn</button>
+          <button id="copy-page-link" class="util-btn util-btn-copy" type="button">Copy Link</button>
+        </section>
+
+        <section class="links-section" aria-label="Social links">
+          <div id="links-list" class="links-list"></div>
+        </section>
+      </section>
+    </main>
+
+    <template id="social-link-template">
+      <article class="social-link" data-platform="">
+        <a class="social-link-main" target="_blank" rel="noopener noreferrer">
+          <span class="icon-wrap" aria-hidden="true"></span>
+          <span class="social-name"></span>
+        </a>
+        <div class="share-actions" aria-label="Share this link">
+          <button class="mini-share" type="button" data-share="facebook" title="Share on Facebook">f</button>
+          <button class="mini-share" type="button" data-share="telegram" title="Share on Telegram">✈</button>
+          <button class="mini-share" type="button" data-share="twitter" title="Share on Twitter/X">𝕏</button>
+          <button class="mini-share" type="button" data-share="linkedin" title="Share on LinkedIn">in</button>
+          <button class="mini-share copy-link" type="button" title="Copy link">⧉</button>
+        </div>
+      </article>
+    </template>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
