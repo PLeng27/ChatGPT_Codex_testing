@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PulseWire Media | Modern News Hub</title>
+    <meta
+      name="description"
+      content="PulseWire Media is a clean, fast-loading news and media landing page template designed for social sharing and GitHub Pages deployment."
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="PulseWire Media | Modern News Hub" />
+    <meta
+      property="og:description"
+      content="Discover featured stories, videos, and reports in a modern, responsive media layout optimized for social sharing."
+    />
+    <meta
+      property="og:image"
+      content="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=1200&q=80"
+    />
+    <meta property="og:url" content="https://yourusername.github.io/your-repo/" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="PulseWire Media | Modern News Hub" />
+    <meta
+      name="twitter:description"
+      content="A clean and responsive media landing page template for news, video, and social sharing."
+    />
+    <meta
+      name="twitter:image"
+      content="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=1200&q=80"
+    />
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#" class="logo" aria-label="PulseWire homepage">
+          <span class="logo-mark">PW</span>
+          <span class="logo-text">PulseWire Media</span>
+        </a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">☰</button>
+        <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+          <a href="#top-story">Top Story</a>
+          <a href="#news-grid">Latest</a>
+          <a href="#footer">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="top-story" class="hero container" aria-labelledby="hero-title">
+        <article class="hero-card">
+          <p class="eyebrow">Featured Story</p>
+          <h1 id="hero-title">Loading featured headline…</h1>
+          <p id="hero-description"></p>
+          <div class="hero-actions">
+            <a id="hero-link" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">Read Full Story</a>
+            <button id="hero-share" class="btn btn-ghost" type="button">Share Story</button>
+          </div>
+        </article>
+      </section>
+
+      <section class="container controls" aria-label="News filters">
+        <div class="filter-group" id="filter-group" role="group" aria-label="Filter by category"></div>
+      </section>
+
+      <section id="news-grid" class="container" aria-labelledby="latest-headline">
+        <div class="section-header">
+          <h2 id="latest-headline">Latest Media</h2>
+          <p>Fresh reports, explainers, and video briefs curated for social audiences.</p>
+        </div>
+        <div id="cards-grid" class="cards-grid"></div>
+      </section>
+    </main>
+
+    <footer id="footer" class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> PulseWire Media. Built for GitHub Pages.</p>
+        <nav class="social-nav" aria-label="Social media links">
+          <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="https://t.me" target="_blank" rel="noopener noreferrer">Telegram</a>
+          <a href="https://x.com" target="_blank" rel="noopener noreferrer">Twitter/X</a>
+          <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </nav>
+      </div>
+    </footer>
+
+    <template id="news-card-template">
+      <article class="news-card">
+        <a class="thumb-link" target="_blank" rel="noopener noreferrer">
+          <img class="thumb" alt="" loading="lazy" />
+        </a>
+        <div class="news-card-body">
+          <span class="tag"></span>
+          <h3 class="news-title"></h3>
+          <p class="news-description"></p>
+          <div class="card-actions">
+            <a class="btn btn-primary read-more" target="_blank" rel="noopener noreferrer">Read more</a>
+            <button class="btn btn-ghost card-share" type="button">Share</button>
+            <button class="btn btn-ghost copy-link" type="button">Copy Link</button>
+          </div>
+        </div>
+      </article>
+    </template>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
